@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3D78C2E5-449D-F5C5-DE2A-C1F358E77D03" name="LAVADO_PESO">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>50C939A9-E949-86A2-8CB4-D7464E9F9715</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="peso_kg" id="DB919CB0-7A88-67DC-783F-6215615E11BD">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>C5470B36-6F2C-A056-EDF0-D8F5DBBD6DA2</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,18,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="codigo" id="70A4FD1D-7CE0-A5A4-3122-B53AB66651F2">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>52BC2001-B62F-14DB-8C94-62EEF177A58C</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F7AD1271-F35C-8B6B-8811-59E6083F1E8A" referredColumn="9CBD487C-E61F-BA0A-FC70-F16A87FB0714"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="29CDD749-F24B-40B6-127A-97228234B22B" name="LAVADO_PESO_PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>1C53187E-5B2E-853B-EE42-2C9F196D3BED</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70A4FD1D-7CE0-A5A4-3122-B53AB66651F2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A0482839-118E-F358-AE88-9B00F0364343" name="LAVADO_PESO_ORDENES_FK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:02 UTC</createdTime>
+<generatorID>D4EC1AEE-5B36-E7A9-DE9E-6BEA08D80947</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70A4FD1D-7CE0-A5A4-3122-B53AB66651F2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

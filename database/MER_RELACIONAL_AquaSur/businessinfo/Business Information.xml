@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="A740388A-2D01-C758-4F6E-7DAA343C1BFE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:22:00 UTC</createdTime>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A39F8E12-0D2A-30F0-1114-0A20D1188516" name="LAVADO_SECO">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>554901FF-13DD-5538-4B29-22D3BBC6B3A0</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="categoria" id="078CC763-012F-C4CA-22D7-E2E158516D82">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>43CBFEC6-2C5C-BA2E-24A4-E24CEA2A924C</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad" id="C09159FC-6A9E-D889-C2DA-BE79789F1BC7">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>3BBA39E7-38E2-6C04-6483-A8430E596300</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="codigo" id="10A2C76F-8FCF-27CD-9812-4B1502C9D063">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>2BEE0C9A-4847-9A29-41BE-9C259B67FBB9</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6A234D06-34BA-C226-4758-D4C83C0A3501" referredColumn="9CBD487C-E61F-BA0A-FC70-F16A87FB0714"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="72A11BF5-68B6-6361-CDA6-22689A707A0E" name="LAVADO_SECO_PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>8B30EF8A-AD02-1EE1-89EC-281ADFB2563A</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="10A2C76F-8FCF-27CD-9812-4B1502C9D063"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="46081D3D-A564-730F-8597-60DFB2F62395" name="LAVADO_SECO_ORDENES_FK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:02 UTC</createdTime>
+<generatorID>F23B20AE-382B-4E60-92FE-179687DEE562</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="10A2C76F-8FCF-27CD-9812-4B1502C9D063"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

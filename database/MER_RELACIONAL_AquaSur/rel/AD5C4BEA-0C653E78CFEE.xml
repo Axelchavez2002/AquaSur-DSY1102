@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" mainViewID="73A69701-B10B-EC8E-2245-42FD92D0DAEF">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:22:02 UTC</createdTime>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>

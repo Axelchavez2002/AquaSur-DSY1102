@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_1" directorySegmentName="seg_0" id="39095532-1921-208F-8B7B-D554BB346008">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:29:52 UTC</createdTime>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<sourcePk>D62E1388-7393-8892-8334-161BB4ACB86B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6A2F0883-640E-3DCE-FEBD-1F13CA6DBFB9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A591FB00-8434-9616-3E56-8FDCF01F9854</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

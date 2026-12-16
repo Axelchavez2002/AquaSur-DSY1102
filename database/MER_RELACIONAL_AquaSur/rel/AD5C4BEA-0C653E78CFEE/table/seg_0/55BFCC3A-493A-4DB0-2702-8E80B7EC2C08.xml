@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="55BFCC3A-493A-4DB0-2702-8E80B7EC2C08" name="CLIENTES">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>6A2F0883-640E-3DCE-FEBD-1F13CA6DBFB9</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<ordsAlias>cliente</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="184CF3CA-8171-FF7F-0F17-EF72E860AFC5">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>D492428C-1BD0-746D-F463-60179B172941</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombres" id="B97CF915-EC2D-393F-0044-1A84D3161250">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>04725801-BDB9-2AA0-35A1-87F3590DA875</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="apellidos" id="0AB42D86-619C-6A64-4975-C3424DC2492B">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>54D8F3A5-036D-F9DA-952F-9B44D9CAD3D6</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="B2FFE878-B5FA-FA86-54FE-94A539A1A74C">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>B72618F9-2C44-D208-2DFD-4946235F485F</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo" id="C0729E79-52BB-4A8D-D0D8-60C99B5A6081">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>78B5C7CE-EDBC-13DA-DEC1-AA1251E1DEF5</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B87EF58E-1F9A-67F8-72E2-E547255AE8A9" name="CLIENTE_PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>D62E1388-7393-8892-8334-161BB4ACB86B</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="184CF3CA-8171-FF7F-0F17-EF72E860AFC5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

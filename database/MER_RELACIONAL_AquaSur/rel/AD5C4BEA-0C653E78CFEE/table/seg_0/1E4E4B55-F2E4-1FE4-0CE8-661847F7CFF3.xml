@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1E4E4B55-F2E4-1FE4-0CE8-661847F7CFF3" name="ORDENES">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>A591FB00-8434-9616-3E56-8FDCF01F9854</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="9CBD487C-E61F-BA0A-FC70-F16A87FB0714">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>10804F4B-85E9-1A4B-A875-022E549DEE27</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ingreso" id="7417CC67-A97D-4CC3-CBC4-7B2BF19B1C3D">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>66D5C819-28BE-89CE-3528-0D3C41DA1F00</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="CD8459E4-E40C-1097-EA41-62C5E93A50FE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>ABBD485E-A502-7266-DB71-0ED447CADAF9</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="modalidad" id="3E32F8BE-35BF-B2C3-6F61-B46E19945592">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>E47A7BA8-AFCC-E112-3F79-188DDF98AB4E</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="90E46001-E733-503D-CA2F-0D46100844AE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>5A756B7C-713B-5255-0A7C-8903BE2ABFFE</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_cliente" id="4EA6361E-5445-400D-2AFF-3F3D20BDCD24">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>D17ADFF8-1D84-1013-6D85-C3463F478EFE</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5E28149C-62E9-7CE6-71C7-1F14DE1D8A6B" referredColumn="184CF3CA-8171-FF7F-0F17-EF72E860AFC5"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5F93FF4B-DB20-AD76-2051-0F3E313E8916" name="ORDENES_PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>A6246D02-955E-CE4E-DD48-2BDD4577D191</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9CBD487C-E61F-BA0A-FC70-F16A87FB0714"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EDBD1F51-7E89-18F4-D19D-C9D95C4484B4" name="ORDENES_CLIENTE_FK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:34:01 UTC</createdTime>
+<generatorID>39095532-1921-208F-8B7B-D554BB346008</generatorID>
+<ownerDesignName>MER_RELACIONAL_AquaSur</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4EA6361E-5445-400D-2AFF-3F3D20BDCD24"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
