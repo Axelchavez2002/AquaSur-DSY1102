@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.aquasur.controller.OrdenController" spacing="16" prefWidth="1160" prefHeight="640">
+    <padding><Insets top="22" right="24" bottom="22" left="24"/></padding>
+    <HBox alignment="CENTER_LEFT">
+        <VBox spacing="3">
+            <Label text="Órdenes de servicio" styleClass="titulo"/>
+            <Label text="Consulta, registra y gestiona las entregas." styleClass="secundario"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Nueva orden" onAction="#nueva" styleClass="primario"/>
+    </HBox>
+    <HBox spacing="14">
+        <VBox spacing="3" styleClass="indicador" HBox.hgrow="ALWAYS">
+            <Label text="Órdenes visualizadas" styleClass="secundario"/>
+            <Label fx:id="lblCantidad" text="0" styleClass="metrica"/>
+        </VBox>
+        <VBox spacing="3" styleClass="indicador" HBox.hgrow="ALWAYS">
+            <Label text="Valor total visualizado" styleClass="secundario"/>
+            <Label fx:id="lblSuma" text="0" styleClass="metrica"/>
+        </VBox>
+    </HBox>
+    <VBox spacing="12" VBox.vgrow="ALWAYS" styleClass="panel">
+        <HBox spacing="12" alignment="BOTTOM_LEFT">
+            <VBox spacing="4" HBox.hgrow="ALWAYS">
+                <Label text="Buscar orden" styleClass="etiqueta"/>
+                <TextField fx:id="txtBuscar" promptText="Código o nombre del cliente"/>
+            </VBox>
+            <VBox spacing="4">
+                <Label text="Estado" styleClass="etiqueta"/>
+                <ComboBox fx:id="cmbEstado" prefWidth="150"/>
+            </VBox>
+            <Button text="Limpiar filtros" onAction="#limpiarFiltros" styleClass="secundario-btn"/>
+            <Button text="Actualizar" onAction="#actualizar" styleClass="secundario-btn"/>
+        </HBox>
+        <TableView fx:id="tblOrdenes" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="90"/>
+                <TableColumn fx:id="colCliente" text="Cliente" prefWidth="215"/>
+                <TableColumn fx:id="colFecha" text="Fecha de ingreso" prefWidth="135"/>
+                <TableColumn fx:id="colTipo" text="Servicio" prefWidth="140"/>
+                <TableColumn fx:id="colModalidad" text="Modalidad" prefWidth="100"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="110"/>
+                <TableColumn fx:id="colValor" text="Valor final" prefWidth="140"/>
+            </columns>
+            <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+            <placeholder><Label text="No hay órdenes coincidentes."/></placeholder>
+        </TableView>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button fx:id="btnDetalle" text="Ver detalle" onAction="#detalle" styleClass="secundario-btn"/>
+            <Button fx:id="btnModificar" text="Modificar" onAction="#modificar" styleClass="secundario-btn"/>
+            <Button fx:id="btnEliminar" text="Eliminar" onAction="#eliminar" styleClass="peligro"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnEntregar" text="Marcar como entregada" onAction="#entregar" styleClass="primario"/>
+        </HBox>
+        <Label text="Las órdenes entregadas quedan disponibles únicamente para consulta." styleClass="secundario"/>
+    </VBox>
+</VBox>
