@@ -5,7 +5,7 @@ import cl.duoc.aquasur.model.*;
 import cl.duoc.aquasur.repository.ClienteRepository;
 import cl.duoc.aquasur.repository.OrdenRepository;
 import cl.duoc.aquasur.util.Interfaz;
-import javafx.beans.property.SimpleStringProperty;
+import javafx.beans.property.SimpleLongProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
@@ -34,7 +34,8 @@ public class OrdenController {
     @FXML private TextField txtBuscar;
     @FXML private ComboBox<String> cmbEstado;
     @FXML private TableView<OrdenServicio> tblOrdenes;
-    @FXML private TableColumn<OrdenServicio, String> colCodigo, colCliente, colValor;
+    @FXML private TableColumn<OrdenServicio, String> colCodigo, colCliente;
+    @FXML private TableColumn<OrdenServicio, Long> colValor;
     @FXML private TableColumn<OrdenServicio, LocalDate> colFecha;
     @FXML private TableColumn<OrdenServicio, TipoServicio> colTipo;
     @FXML private TableColumn<OrdenServicio, Modalidad> colModalidad;
@@ -50,7 +51,15 @@ public class OrdenController {
         colTipo.setCellValueFactory(new PropertyValueFactory<>("tipoServicio"));
         colModalidad.setCellValueFactory(new PropertyValueFactory<>("modalidad"));
         colEstado.setCellValueFactory(new PropertyValueFactory<>("estado"));
-        colValor.setCellValueFactory(fila -> new SimpleStringProperty(Interfaz.moneda(fila.getValue().getValorFinal())));
+        colValor.setCellValueFactory(fila ->
+                new SimpleLongProperty(fila.getValue().getValorFinal()).asObject());
+        colValor.setCellFactory(columna -> new TableCell<OrdenServicio, Long>() {
+            @Override
+            protected void updateItem(Long valor, boolean vacia) {
+                super.updateItem(valor, vacia);
+                setText(vacia || valor == null ? null : Interfaz.moneda(valor));
+            }
+        });
         tblOrdenes.setItems(visibles);
         cmbEstado.setItems(FXCollections.observableArrayList("Todos", "Pendiente", "Entregada"));
         cmbEstado.getSelectionModel().selectFirst();
