@@ -1,6 +1,7 @@
 # AquaSur | Sistema de gestión de lavandería
 
-Proyecto JavaFX + MySQL para Desarrollo Orientado a Objetos (DSY1102, Duoc UC). Integrantes: Axel Chávez y Cristóbal Alonso Zamorano Contreras. Importación en IntelliJ IDEA mediante Maven y vistas FXML editables en Scene Builder.
+Con AquaSur puedes registrar clientes y órdenes de lavandería, calcular cuánto cobrar y llevar el control de las entregas.  
+Es el proyecto de Axel Chávez y Cristóbal Alonso Zamorano Contreras para Desarrollo Orientado a Objetos (DSY1102) en Duoc UC.
 
 ## 1. Requisitos
 
