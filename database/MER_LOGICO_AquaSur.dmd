@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MER_LOGICO_AquaSur" id="D87D8B10-31A1-0F82-64F3-FB05235A5900" version="3.5">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:21:59 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D87D8B10-31A1-0F82-64F3-FB05235A5900</designId>
+</OSDM_Design>

@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6A2F0883-640E-3DCE-FEBD-1F13CA6DBFB9" name="CLIENTE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:22:12 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rut" id="D492428C-1BD0-746D-F463-60179B172941">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:22:18 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombres" id="04725801-BDB9-2AA0-35A1-87F3590DA875">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:23:28 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellidos" id="54D8F3A5-036D-F9DA-952F-9B44D9CAD3D6">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:23:42 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="B72618F9-2C44-D208-2DFD-4946235F485F">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:24:51 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="78B5C7CE-EDBC-13DA-DEC1-AA1251E1DEF5">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:25:02 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D62E1388-7393-8892-8334-161BB4ACB86B" name="CLIENTE PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:22:31 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D492428C-1BD0-746D-F463-60179B172941</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

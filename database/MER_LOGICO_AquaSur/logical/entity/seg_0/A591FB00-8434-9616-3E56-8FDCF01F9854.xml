@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A591FB00-8434-9616-3E56-8FDCF01F9854" name="ORDENES">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:25:16 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo" id="10804F4B-85E9-1A4B-A875-022E549DEE27">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:25:24 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_ingreso" id="66D5C819-28BE-89CE-3528-0D3C41DA1F00">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:25:32 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="ABBD485E-A502-7266-DB71-0ED447CADAF9">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:26:27 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modalidad" id="E47A7BA8-AFCC-E112-3F79-188DDF98AB4E">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:26:39 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="5A756B7C-713B-5255-0A7C-8903BE2ABFFE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:26:56 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="D17ADFF8-1D84-1013-6D85-C3463F478EFE">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:29:52 UTC</createdTime>
+<generatorID>39095532-1921-208F-8B7B-D554BB346008</generatorID>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<referedAttribute>D492428C-1BD0-746D-F463-60179B172941</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A6246D02-955E-CE4E-DD48-2BDD4577D191" name="ORDENES PK">
+<createdBy>goxnji</createdBy>
+<createdTime>2026-12-16 02:25:31 UTC</createdTime>
+<ownerDesignName>MER_LOGICO_AquaSur</ownerDesignName>
+<engineerTo>
+<item key="AD5C4BEA-98B5-54CC-30D5-0C653E78CFEE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>10804F4B-85E9-1A4B-A875-022E549DEE27</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
