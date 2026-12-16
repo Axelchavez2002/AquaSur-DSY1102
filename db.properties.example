@@ -1,0 +1,5 @@
+# Copia este archivo como db.properties en la raíz del proyecto.
+# Ajusta el usuario, contraseña y puerto a tu instalación de MySQL.
+db.url=jdbc:mysql://localhost:3306/aquasur_db?serverTimezone=UTC
+db.user=root
+db.password=
