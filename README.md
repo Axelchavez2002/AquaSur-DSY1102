@@ -1,2 +1,2 @@
-Con AquaSur puedes registrar clientes y órdenes de lavandería, calcular cuánto cobrar y llevar el control de las entregas.  
-Es el proyecto de Axel Chávez y Cristóbal Alonso Zamorano Contreras para Desarrollo Orientado a Objetos (DSY1102) en Duoc UC.
+AquaSur es el proyecto de lavandería que presentamos con Axel para el examen de POO.  
+Sirve para guardar clientes, crear órdenes, calcular el precio y ver cuáles ya se entregaron.
