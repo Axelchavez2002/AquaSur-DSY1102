@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.aquasur.controller.PrincipalController" prefWidth="1160" prefHeight="720" styleClass="pagina">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="16" styleClass="barra">
+            <padding><Insets top="17" right="24" bottom="17" left="24"/></padding>
+            <VBox spacing="2">
+                <Label text="AquaSur" styleClass="marca"/>
+                <Label text="Gestión de lavandería" styleClass="submarca"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnClientes" text="Clientes" onAction="#abrirClientes" styleClass="nav-activo"/>
+            <Button fx:id="btnOrdenes" text="Órdenes de servicio" onAction="#abrirOrdenes" styleClass="nav-inactivo"/>
+        </HBox>
+    </top>
+    <center><StackPane fx:id="contenido"/></center>
+</BorderPane>

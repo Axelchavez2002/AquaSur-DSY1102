@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.aquasur.controller.ClienteController" spacing="16" prefWidth="1160" prefHeight="640">
+    <padding><Insets top="22" right="24" bottom="22" left="24"/></padding>
+    <HBox alignment="CENTER_LEFT">
+        <VBox spacing="4">
+            <Label text="Clientes" styleClass="titulo"/>
+            <Label text="Registra y administra los datos de contacto." styleClass="secundario"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Actualizar" onAction="#actualizar" styleClass="secundario-btn"/>
+    </HBox>
+    <HBox spacing="18" VBox.vgrow="ALWAYS">
+        <VBox spacing="12" HBox.hgrow="ALWAYS" styleClass="panel">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <VBox spacing="5" HBox.hgrow="ALWAYS">
+                    <Label text="Buscar cliente" styleClass="etiqueta"/>
+                    <TextField fx:id="txtBuscar" promptText="RUT, nombres o apellidos"/>
+                </VBox>
+                <Label fx:id="lblCantidad" text="0 cliente(s)" styleClass="secundario"/>
+            </HBox>
+            <TableView fx:id="tblClientes" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colRut" text="RUT" prefWidth="100"/>
+                    <TableColumn fx:id="colNombres" text="Nombres" prefWidth="135"/>
+                    <TableColumn fx:id="colApellidos" text="Apellidos" prefWidth="135"/>
+                    <TableColumn fx:id="colTelefono" text="Teléfono" prefWidth="110"/>
+                    <TableColumn fx:id="colCorreo" text="Correo" prefWidth="175"/>
+                </columns>
+                <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+                <placeholder><Label text="No hay clientes coincidentes."/></placeholder>
+            </TableView>
+        </VBox>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefWidth="330" minWidth="300" styleClass="form-scroll">
+            <content><VBox spacing="10" styleClass="panel">
+            <Label fx:id="lblModo" text="Nuevo cliente" styleClass="subtitulo"/>
+            <Label text="RUT" styleClass="etiqueta"/>
+            <TextField fx:id="txtRut" promptText="12345678-K"/>
+            <Label text="Nombres" styleClass="etiqueta"/>
+            <TextField fx:id="txtNombres" promptText="Nombres"/>
+            <Label text="Apellidos" styleClass="etiqueta"/>
+            <TextField fx:id="txtApellidos" promptText="Apellidos"/>
+            <Label text="Teléfono" styleClass="etiqueta"/>
+            <TextField fx:id="txtTelefono" promptText="+56 9 ..."/>
+            <Label text="Correo electrónico" styleClass="etiqueta"/>
+            <TextField fx:id="txtCorreo" promptText="nombre@ejemplo.cl"/>
+            <Button fx:id="btnGuardar" text="Guardar cliente" onAction="#guardar" maxWidth="1.7976931348623157E308" styleClass="primario"/>
+            <HBox spacing="8">
+                <Button fx:id="btnModificar" text="Modificar" onAction="#modificar" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308" styleClass="secundario-btn"/>
+                <Button fx:id="btnEliminar" text="Eliminar" onAction="#eliminar" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308" styleClass="peligro"/>
+            </HBox>
+            <Button text="Limpiar formulario" onAction="#limpiar" maxWidth="1.7976931348623157E308" styleClass="secundario-btn"/>
+            <Label wrapText="true" text="Selecciona un cliente de la tabla para editarlo. Su RUT no se puede cambiar." styleClass="secundario"/>
+            </VBox></content>
+        </ScrollPane>
+    </HBox>
+</VBox>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.aquasur.controller.OrdenFormularioController"
+            prefWidth="690" prefHeight="680" styleClass="pagina">
+    <top>
+        <VBox spacing="4" styleClass="encabezado-form">
+            <padding><Insets top="16" right="24" bottom="12" left="24"/></padding>
+            <Label fx:id="lblTitulo" text="Nueva orden" styleClass="titulo"/>
+            <Label text="Completa los datos del servicio y revisa el cobro antes de guardar." styleClass="secundario" wrapText="true"/>
+        </VBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER">
+            <content>
+                <VBox spacing="12">
+                    <padding><Insets top="12" right="24" bottom="12" left="24"/></padding>
+                    <HBox spacing="14">
+                        <VBox spacing="5" HBox.hgrow="ALWAYS">
+                            <Label text="Código" styleClass="etiqueta"/>
+                            <TextField fx:id="txtCodigo" promptText="Ej. ORD-001"/>
+                        </VBox>
+                        <VBox spacing="5" prefWidth="150">
+                            <Label text="Fecha de ingreso" styleClass="etiqueta"/>
+                            <Label fx:id="lblFecha" text="Fecha actual" styleClass="campo-readonly"/>
+                        </VBox>
+                    </HBox>
+                    <Label text="Cliente registrado" styleClass="etiqueta"/>
+                    <ComboBox fx:id="cmbCliente" promptText="Seleccione cliente" maxWidth="1.7976931348623157E308"/>
+                    <HBox spacing="14">
+                        <VBox spacing="5" HBox.hgrow="ALWAYS">
+                            <Label text="Tipo de servicio" styleClass="etiqueta"/>
+                            <ComboBox fx:id="cmbTipo" maxWidth="1.7976931348623157E308"/>
+                        </VBox>
+                        <VBox spacing="5" HBox.hgrow="ALWAYS">
+                            <Label text="Modalidad" styleClass="etiqueta"/>
+                            <ComboBox fx:id="cmbModalidad" maxWidth="1.7976931348623157E308"/>
+                        </VBox>
+                    </HBox>
+                    <VBox fx:id="panelPeso" spacing="5">
+                        <Label text="Peso total (kg)" styleClass="etiqueta"/>
+                        <TextField fx:id="txtPeso" promptText="Ej. 4,5"/>
+                        <Label text="Tarifa: $3.500 por kilogramo. Mínimo 1 kg." styleClass="secundario"/>
+                    </VBox>
+                    <VBox fx:id="panelSeco" spacing="7">
+                        <HBox spacing="14">
+                            <VBox spacing="5" HBox.hgrow="ALWAYS">
+                                <Label text="Categoría de prenda" styleClass="etiqueta"/>
+                                <ComboBox fx:id="cmbCategoria" maxWidth="1.7976931348623157E308" promptText="Seleccione categoría"/>
+                            </VBox>
+                            <VBox spacing="5" prefWidth="160">
+                                <Label text="Cantidad" styleClass="etiqueta"/>
+                                <TextField fx:id="txtCantidad" promptText="Ej. 3"/>
+                            </VBox>
+                        </HBox>
+                        <Label text="Camisa $2.500 · Pantalón $3.000 · Chaqueta $5.000 · Abrigo $7.000" styleClass="secundario" wrapText="true"/>
+                    </VBox>
+                    <VBox spacing="9" styleClass="panel">
+                        <Label text="Resumen del cobro" styleClass="subtitulo"/>
+                        <HBox><Label text="Valor base"/><Region HBox.hgrow="ALWAYS"/><Label fx:id="lblBase" text="—"/></HBox>
+                        <HBox><Label text="Descuento"/><Region HBox.hgrow="ALWAYS"/><Label fx:id="lblDescuento" text="—"/></HBox>
+                        <HBox><Label text="Recargo exprés"/><Region HBox.hgrow="ALWAYS"/><Label fx:id="lblRecargo" text="—"/></HBox>
+                        <Separator/>
+                        <HBox alignment="CENTER_LEFT"><Label text="Valor final" styleClass="etiqueta"/><Region HBox.hgrow="ALWAYS"/><Label fx:id="lblFinal" text="—" styleClass="metrica"/></HBox>
+                    </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="12" styleClass="pie-form">
+            <padding><Insets top="13" right="24" bottom="13" left="24"/></padding>
+            <Button text="Cancelar" onAction="#cancelar" styleClass="secundario-btn"/>
+            <Button text="Confirmar y guardar" onAction="#guardar" styleClass="primario"/>
+        </HBox>
+    </bottom>
+</BorderPane>
