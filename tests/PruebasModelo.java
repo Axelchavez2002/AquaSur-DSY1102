@@ -71,6 +71,18 @@ public class PruebasModelo {
         List<OrdenServicio> lista = List.of(peso("POL1","10",Modalidad.EXPRES), new LavadoEnSeco("POL2",cliente,Modalidad.NORMAL,CategoriaPrenda.ABRIGO,1));
         long total = 0; for (OrdenServicio orden : lista) total += orden.calcularValorFinal();
         igual(44800,total,"polimorfismo y suma");
+        igual(30000, peso("LIM1", "8.571428", Modalidad.NORMAL).calcularValorFinal(),
+                "la base inferior a 30.000 solo alcanza el umbral al redondear");
+        igual(27000, peso("LIM2", "8.571429", Modalidad.NORMAL).calcularValorFinal(),
+                "la base superior a 30.000 recibe el descuento");
+        error(IllegalArgumentException.class,
+                () -> peso("LIM3", "1.1234567", Modalidad.NORMAL),
+                "rechaza un peso con siete decimales");
+        error(IllegalArgumentException.class,
+                () -> peso("LIM4", "1000000000000", Modalidad.NORMAL),
+                "rechaza un peso con trece cifras enteras");
+        verificar(peso("lim5", "1", Modalidad.NORMAL).getCodigo().equals("LIM5"),
+                "normaliza el código de orden a mayúsculas");
         System.out.println("Pruebas de modelo aprobadas: " + correctas);
 
     }
